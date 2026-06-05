@@ -1,0 +1,1449 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>주식회사 드림윈빌딩서비스 | 대전·세종 기업 정기청소·시설관리 전문</title>
+  <meta name="description" content="대전·세종 지역 No.1 B2B 건물관리 전문기업. 기업 정기청소, 빌딩 시설관리를 직고용 전문인력으로 체계적으로 관리합니다. 무료 현장점검 신청 가능." />
+  <meta name="keywords" content="대전 기업정기청소, 세종 사무실청소, 빌딩 정기관리, B2B 청소업체, 대전 빌딩관리, 세종 시설관리, 사무실 정기청소, 충청 건물관리" />
+  <meta property="og:title" content="드림윈빌딩서비스 | 대전·세종 기업 정기청소·시설관리" />
+  <meta property="og:description" content="직고용 전문인력, 체계적 품질관리, 투명한 비용 구조. 기업 파트너를 위한 프리미엄 건물관리 서비스." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@300;400;500;700;900&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0B1F3A;
+      --navy-mid: #122A50;
+      --navy-light: #1A3A6B;
+      --blue-accent: #1E6CB6;
+      --blue-bright: #2B87D8;
+      --gold: #C8992A;
+      --gold-light: #E8B84B;
+      --white: #FFFFFF;
+      --off-white: #F6F8FB;
+      --gray-light: #EAEEf4;
+      --gray-mid: #8A97AB;
+      --gray-dark: #3C4A5C;
+      --text-main: #1A2535;
+      --text-sub: #5A6B80;
+      --shadow-sm: 0 2px 12px rgba(11,31,58,0.08);
+      --shadow-md: 0 8px 40px rgba(11,31,58,0.14);
+      --shadow-lg: 0 20px 60px rgba(11,31,58,0.20);
+      --radius: 4px;
+      --radius-lg: 12px;
+      --transition: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      color: var(--text-main);
+      background: var(--white);
+      overflow-x: hidden;
+      line-height: 1.7;
+    }
+
+    /* ── HEADER ── */
+    header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: rgba(11, 31, 58, 0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(200,153,42,0.25);
+      transition: var(--transition);
+    }
+    .header-inner {
+      max-width: 1280px; margin: 0 auto;
+      padding: 0 32px;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 72px;
+    }
+    .logo {
+      display: flex; align-items: center; gap: 12px; text-decoration: none;
+    }
+    .logo-mark {
+      width: 42px; height: 42px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      border-radius: var(--radius);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'DM Serif Display', serif;
+      font-size: 20px; color: var(--navy); font-weight: 400;
+      letter-spacing: -0.5px;
+      flex-shrink: 0;
+    }
+    .logo-text { display: flex; flex-direction: column; line-height: 1.2; }
+    .logo-ko {
+      font-size: 13px; font-weight: 700; color: var(--white);
+      letter-spacing: 0.03em;
+    }
+    .logo-en {
+      font-size: 9px; font-weight: 400; color: var(--gold-light);
+      letter-spacing: 0.12em; text-transform: uppercase;
+    }
+    nav { display: flex; align-items: center; gap: 32px; }
+    nav a {
+      font-size: 13px; font-weight: 500; color: rgba(255,255,255,0.75);
+      text-decoration: none; letter-spacing: 0.03em;
+      transition: color var(--transition);
+      position: relative;
+    }
+    nav a::after {
+      content: ''; position: absolute; bottom: -4px; left: 0; right: 100%;
+      height: 1px; background: var(--gold);
+      transition: right var(--transition);
+    }
+    nav a:hover { color: var(--white); }
+    nav a:hover::after { right: 0; }
+
+    .btn-header {
+      padding: 10px 22px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      color: var(--navy); font-size: 12px; font-weight: 700;
+      border: none; border-radius: var(--radius); cursor: pointer;
+      text-decoration: none; letter-spacing: 0.05em;
+      transition: transform var(--transition), box-shadow var(--transition);
+      white-space: nowrap;
+    }
+    .btn-header:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(200,153,42,0.4);
+    }
+
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      cursor: pointer; padding: 4px;
+    }
+    .hamburger span {
+      display: block; width: 24px; height: 2px;
+      background: var(--white); border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    /* ── MOBILE NAV ── */
+    .mobile-nav {
+      display: none; position: fixed; top: 72px; left: 0; right: 0;
+      background: var(--navy); z-index: 999;
+      padding: 20px 32px 28px;
+      border-bottom: 2px solid var(--gold);
+      flex-direction: column; gap: 0;
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a {
+      font-size: 15px; font-weight: 500; color: rgba(255,255,255,0.85);
+      text-decoration: none; padding: 14px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .mobile-nav a:last-child { border-bottom: none; }
+    .mobile-nav .btn-mobile-cta {
+      margin-top: 16px;
+      display: block; text-align: center;
+      padding: 14px; background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: var(--navy); font-weight: 700; font-size: 14px;
+      border-radius: var(--radius); text-decoration: none;
+    }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100vh;
+      background: var(--navy);
+      position: relative; overflow: hidden;
+      display: flex; align-items: center;
+      padding-top: 72px;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 60% 80% at 75% 50%, rgba(30,108,182,0.18) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 60% at 20% 80%, rgba(200,153,42,0.08) 0%, transparent 60%);
+    }
+    /* Grid pattern */
+    .hero-grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+    /* Decorative circle */
+    .hero-circle {
+      position: absolute; right: -120px; top: 50%; transform: translateY(-50%);
+      width: 600px; height: 600px;
+      border: 1px solid rgba(200,153,42,0.12);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero-circle::before {
+      content: ''; position: absolute; inset: 40px;
+      border: 1px solid rgba(30,108,182,0.15);
+      border-radius: 50%;
+    }
+    .hero-circle::after {
+      content: ''; position: absolute; inset: 100px;
+      border: 1px solid rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+
+    .hero-inner {
+      max-width: 1280px; margin: 0 auto; padding: 80px 32px;
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: 1fr 420px; gap: 80px;
+      align-items: center; width: 100%;
+    }
+
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(200,153,42,0.12);
+      border: 1px solid rgba(200,153,42,0.3);
+      border-radius: 100px; padding: 6px 16px;
+      margin-bottom: 28px;
+    }
+    .hero-badge-dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--gold); animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.3); }
+    }
+    .hero-badge span {
+      font-size: 11px; font-weight: 700; color: var(--gold-light);
+      letter-spacing: 0.1em; text-transform: uppercase;
+    }
+
+    .hero-h1 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: clamp(32px, 4vw, 52px);
+      font-weight: 700; color: var(--white);
+      line-height: 1.25; margin-bottom: 24px;
+      letter-spacing: -0.02em;
+    }
+    .hero-h1 em {
+      font-style: normal; color: var(--gold-light);
+      position: relative;
+    }
+    .hero-h1 em::after {
+      content: ''; position: absolute; bottom: 2px; left: 0; right: 0;
+      height: 3px; background: rgba(200,153,42,0.4);
+      border-radius: 2px;
+    }
+    .hero-sub {
+      font-size: 16px; color: rgba(255,255,255,0.6);
+      max-width: 520px; margin-bottom: 40px; line-height: 1.8;
+    }
+    .hero-ctas {
+      display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 56px;
+    }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 16px 32px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      color: var(--navy); font-size: 14px; font-weight: 700;
+      border: none; border-radius: var(--radius); cursor: pointer;
+      text-decoration: none; letter-spacing: 0.03em;
+      transition: transform var(--transition), box-shadow var(--transition);
+      box-shadow: 0 4px 20px rgba(200,153,42,0.35);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(200,153,42,0.5);
+    }
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 16px 28px;
+      background: transparent; color: var(--white);
+      font-size: 14px; font-weight: 500;
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: var(--radius); cursor: pointer;
+      text-decoration: none;
+      transition: all var(--transition);
+    }
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.08);
+      border-color: rgba(255,255,255,0.5);
+    }
+
+    .hero-stats {
+      display: flex; gap: 40px;
+    }
+    .stat-item { display: flex; flex-direction: column; gap: 4px; }
+    .stat-num {
+      font-family: 'DM Serif Display', serif;
+      font-size: 36px; color: var(--white); line-height: 1;
+    }
+    .stat-num span { font-size: 22px; color: var(--gold-light); }
+    .stat-label {
+      font-size: 11px; font-weight: 500; color: var(--gray-mid);
+      letter-spacing: 0.06em;
+    }
+    .stat-divider { width: 1px; background: rgba(255,255,255,0.1); align-self: stretch; }
+
+    /* Hero card */
+    .hero-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      backdrop-filter: blur(10px);
+    }
+    .hero-card-title {
+      font-size: 12px; font-weight: 700; color: var(--gold);
+      letter-spacing: 0.12em; text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .hero-card-form { display: flex; flex-direction: column; gap: 12px; }
+    .hero-card-form input,
+    .hero-card-form select {
+      width: 100%; padding: 12px 16px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: var(--radius); color: var(--white);
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 13px;
+      transition: border-color var(--transition);
+      appearance: none;
+    }
+    .hero-card-form input::placeholder { color: rgba(255,255,255,0.35); }
+    .hero-card-form select option { background: var(--navy); color: var(--white); }
+    .hero-card-form input:focus,
+    .hero-card-form select:focus {
+      outline: none; border-color: var(--gold);
+    }
+    .hero-card-form .btn-full {
+      width: 100%; padding: 14px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: var(--navy); font-size: 14px; font-weight: 700;
+      border: none; border-radius: var(--radius); cursor: pointer;
+      transition: opacity var(--transition), transform var(--transition);
+    }
+    .hero-card-form .btn-full:hover { opacity: 0.9; transform: translateY(-1px); }
+    .hero-card-note {
+      text-align: center; font-size: 11px; color: rgba(255,255,255,0.35);
+      margin-top: 8px;
+    }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--off-white);
+      border-top: 1px solid var(--gray-light);
+      border-bottom: 3px solid var(--navy);
+    }
+    .trust-bar-inner {
+      max-width: 1280px; margin: 0 auto; padding: 0 32px;
+      display: flex; align-items: stretch; overflow-x: auto;
+    }
+    .trust-item {
+      display: flex; align-items: center; gap: 14px;
+      padding: 22px 32px; flex-shrink: 0;
+      border-right: 1px solid var(--gray-light);
+      flex: 1; min-width: 200px;
+    }
+    .trust-item:last-child { border-right: none; }
+    .trust-icon {
+      width: 40px; height: 40px; flex-shrink: 0;
+      background: var(--navy); border-radius: var(--radius);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .trust-icon svg { width: 20px; height: 20px; stroke: var(--gold-light); fill: none; stroke-width: 1.5; }
+    .trust-text-title {
+      font-size: 13px; font-weight: 700; color: var(--text-main);
+      margin-bottom: 2px;
+    }
+    .trust-text-sub { font-size: 11px; color: var(--text-sub); }
+
+    /* ── SECTION COMMONS ── */
+    section { padding: 100px 0; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+    .section-label {
+      font-size: 11px; font-weight: 700; color: var(--blue-accent);
+      letter-spacing: 0.15em; text-transform: uppercase;
+      margin-bottom: 14px; display: flex; align-items: center; gap: 10px;
+    }
+    .section-label::before {
+      content: ''; width: 24px; height: 2px; background: var(--gold);
+    }
+    .section-title {
+      font-family: 'Noto Serif KR', serif;
+      font-size: clamp(26px, 3vw, 40px);
+      font-weight: 700; color: var(--text-main);
+      line-height: 1.3; letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+    .section-sub {
+      font-size: 15px; color: var(--text-sub); max-width: 560px;
+      line-height: 1.8;
+    }
+
+    /* ── WHY US ── */
+    #why { background: var(--white); }
+    .why-grid {
+      margin-top: 60px;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
+      background: var(--gray-light);
+      border: 1px solid var(--gray-light);
+      border-radius: var(--radius-lg); overflow: hidden;
+    }
+    .why-card {
+      background: var(--white); padding: 40px 32px;
+      transition: background var(--transition);
+      cursor: default;
+    }
+    .why-card:hover { background: var(--off-white); }
+    .why-num {
+      font-family: 'DM Serif Display', serif;
+      font-size: 64px; color: var(--gray-light);
+      line-height: 1; margin-bottom: 16px;
+      letter-spacing: -3px;
+    }
+    .why-icon-wrap {
+      width: 52px; height: 52px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      border-radius: var(--radius); margin-bottom: 20px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .why-icon-wrap svg { width: 24px; height: 24px; stroke: var(--gold-light); fill: none; stroke-width: 1.5; }
+    .why-card-title {
+      font-size: 17px; font-weight: 700; color: var(--text-main);
+      margin-bottom: 12px; line-height: 1.4;
+    }
+    .why-card-desc { font-size: 13px; color: var(--text-sub); line-height: 1.8; }
+    .why-card-tag {
+      display: inline-block; margin-top: 16px;
+      padding: 4px 12px; background: var(--gray-light);
+      border-radius: 100px; font-size: 11px; font-weight: 600;
+      color: var(--blue-accent);
+    }
+
+    /* ── SERVICES ── */
+    #services {
+      background: var(--navy);
+      position: relative; overflow: hidden;
+    }
+    #services::before {
+      content: ''; position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 50% 70% at 90% 30%, rgba(30,108,182,0.2) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 60% at 10% 80%, rgba(200,153,42,0.08) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    #services .section-label { color: var(--gold-light); }
+    #services .section-title { color: var(--white); }
+    #services .section-sub { color: rgba(255,255,255,0.55); }
+
+    .services-grid {
+      margin-top: 60px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
+    }
+    .service-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius-lg); padding: 48px 40px;
+      position: relative; overflow: hidden;
+      transition: border-color var(--transition), background var(--transition);
+    }
+    .service-card:hover {
+      border-color: rgba(200,153,42,0.35);
+      background: rgba(255,255,255,0.06);
+    }
+    .service-card-accent {
+      position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    }
+    .service-icon {
+      width: 64px; height: 64px;
+      border: 1px solid rgba(200,153,42,0.3);
+      border-radius: var(--radius-lg);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 28px;
+    }
+    .service-icon svg { width: 28px; height: 28px; stroke: var(--gold-light); fill: none; stroke-width: 1.5; }
+    .service-card-title {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 22px; font-weight: 700; color: var(--white);
+      margin-bottom: 8px;
+    }
+    .service-card-en {
+      font-size: 11px; font-weight: 500; color: var(--gold);
+      letter-spacing: 0.1em; text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .service-card-desc {
+      font-size: 14px; color: rgba(255,255,255,0.55); line-height: 1.8;
+      margin-bottom: 28px;
+    }
+    .service-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .service-tag {
+      padding: 6px 14px;
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 100px;
+      font-size: 12px; color: rgba(255,255,255,0.6);
+    }
+
+    /* ── PROCESS ── */
+    #process { background: var(--off-white); }
+    .process-steps {
+      margin-top: 64px; position: relative;
+    }
+    /* Connector line */
+    .process-line {
+      position: absolute; top: 36px; left: calc(12.5% + 16px); right: calc(12.5% + 16px);
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), var(--blue-bright));
+    }
+    .process-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+      position: relative; z-index: 2;
+    }
+    .process-item { text-align: center; }
+    .process-bubble {
+      width: 72px; height: 72px; border-radius: 50%;
+      margin: 0 auto 24px;
+      background: var(--white);
+      border: 2px solid var(--navy);
+      display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: 2px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+    .process-bubble-num {
+      font-family: 'DM Serif Display', serif;
+      font-size: 22px; color: var(--navy); line-height: 1;
+    }
+    .process-item:nth-child(2) .process-bubble { border-color: var(--blue-accent); }
+    .process-item:nth-child(2) .process-bubble-num { color: var(--blue-accent); }
+    .process-item:nth-child(3) .process-bubble { border-color: var(--blue-bright); }
+    .process-item:nth-child(3) .process-bubble-num { color: var(--blue-bright); }
+    .process-item:nth-child(4) .process-bubble {
+      background: var(--navy); border-color: var(--navy);
+    }
+    .process-item:nth-child(4) .process-bubble-num { color: var(--gold-light); }
+
+    .process-title {
+      font-size: 16px; font-weight: 700; color: var(--text-main);
+      margin-bottom: 10px; line-height: 1.4;
+    }
+    .process-desc { font-size: 13px; color: var(--text-sub); line-height: 1.7; }
+
+    /* ── MID CTA BANNER ── */
+    .cta-banner {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 50%, var(--blue-accent) 100%);
+      padding: 80px 0; text-align: center; position: relative; overflow: hidden;
+    }
+    .cta-banner::before {
+      content: ''; position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .cta-banner-inner { position: relative; z-index: 2; }
+    .cta-banner h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: clamp(24px, 3vw, 36px);
+      color: var(--white); font-weight: 700;
+      margin-bottom: 16px; line-height: 1.4;
+    }
+    .cta-banner p {
+      font-size: 15px; color: rgba(255,255,255,0.65);
+      margin-bottom: 36px;
+    }
+    .cta-banner-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn-gold {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 16px 36px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: var(--navy); font-size: 14px; font-weight: 700;
+      border: none; border-radius: var(--radius); cursor: pointer;
+      text-decoration: none; letter-spacing: 0.03em;
+      transition: transform var(--transition), box-shadow var(--transition);
+      box-shadow: 0 4px 20px rgba(200,153,42,0.4);
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(200,153,42,0.55);
+    }
+    .btn-outline-white {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 16px 28px;
+      background: transparent; color: var(--white);
+      font-size: 14px; font-weight: 500;
+      border: 1px solid rgba(255,255,255,0.35);
+      border-radius: var(--radius); cursor: pointer; text-decoration: none;
+      transition: all var(--transition);
+    }
+    .btn-outline-white:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: rgba(255,255,255,0.6);
+    }
+
+    /* ── CONTACT ── */
+    #contact { background: var(--white); }
+    .contact-grid {
+      margin-top: 60px;
+      display: grid; grid-template-columns: 1fr 560px; gap: 80px;
+      align-items: start;
+    }
+    .contact-info { padding-top: 8px; }
+    .contact-highlight {
+      background: var(--navy); border-radius: var(--radius-lg);
+      padding: 32px; margin-bottom: 28px;
+    }
+    .contact-highlight-title {
+      font-size: 12px; font-weight: 700; color: var(--gold);
+      letter-spacing: 0.1em; text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .contact-phone {
+      font-family: 'DM Serif Display', serif;
+      font-size: 32px; color: var(--white); letter-spacing: -1px;
+      margin-bottom: 6px;
+    }
+    .contact-hours { font-size: 13px; color: rgba(255,255,255,0.5); }
+    .contact-details { display: flex; flex-direction: column; gap: 16px; }
+    .contact-detail-item { display: flex; align-items: flex-start; gap: 12px; }
+    .contact-detail-icon {
+      width: 36px; height: 36px; flex-shrink: 0;
+      background: var(--off-white); border-radius: var(--radius);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .contact-detail-icon svg { width: 16px; height: 16px; stroke: var(--navy); fill: none; stroke-width: 1.8; }
+    .contact-detail-label { font-size: 11px; font-weight: 600; color: var(--text-sub); margin-bottom: 2px; }
+    .contact-detail-value { font-size: 14px; font-weight: 500; color: var(--text-main); }
+
+    /* Form */
+    .contact-form {
+      background: var(--off-white);
+      border: 1px solid var(--gray-light);
+      border-radius: var(--radius-lg); padding: 40px;
+    }
+    .form-title {
+      font-size: 18px; font-weight: 700; color: var(--text-main);
+      margin-bottom: 6px;
+    }
+    .form-sub { font-size: 13px; color: var(--text-sub); margin-bottom: 28px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+    .form-group label {
+      font-size: 12px; font-weight: 600; color: var(--text-sub);
+      letter-spacing: 0.03em;
+    }
+    .form-group label span { color: #E53935; }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 12px 16px;
+      background: var(--white);
+      border: 1px solid var(--gray-light);
+      border-radius: var(--radius);
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 13px; color: var(--text-main);
+      transition: border-color var(--transition), box-shadow var(--transition);
+      appearance: none;
+    }
+    .form-group textarea { min-height: 100px; resize: vertical; }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none; border-color: var(--blue-accent);
+      box-shadow: 0 0 0 3px rgba(30,108,182,0.1);
+    }
+    .form-submit {
+      width: 100%; padding: 15px;
+      background: linear-gradient(135deg, var(--navy), var(--navy-light));
+      color: var(--white); font-size: 14px; font-weight: 700;
+      border: none; border-radius: var(--radius); cursor: pointer;
+      letter-spacing: 0.03em; margin-top: 8px;
+      transition: opacity var(--transition), transform var(--transition);
+    }
+    .form-submit:hover { opacity: 0.9; transform: translateY(-1px); }
+    .form-note {
+      font-size: 11px; color: var(--text-sub);
+      text-align: center; margin-top: 10px; line-height: 1.6;
+    }
+    .form-success {
+      display: none; text-align: center; padding: 40px 20px;
+    }
+    .form-success-icon {
+      width: 64px; height: 64px; border-radius: 50%;
+      background: #E8F5E9; margin: 0 auto 20px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .form-success-icon svg { width: 32px; height: 32px; stroke: #2E7D32; fill: none; stroke-width: 2; }
+    .form-success h3 { font-size: 18px; font-weight: 700; color: var(--text-main); margin-bottom: 10px; }
+    .form-success p { font-size: 14px; color: var(--text-sub); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      border-top: 2px solid var(--gold);
+      padding: 60px 0 30px;
+    }
+    .footer-inner {
+      max-width: 1280px; margin: 0 auto; padding: 0 32px;
+    }
+    .footer-top {
+      display: grid; grid-template-columns: 280px 1fr auto;
+      gap: 60px; padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .footer-about {}
+    .footer-logo {
+      display: flex; align-items: center; gap: 12px;
+      margin-bottom: 18px;
+    }
+    .footer-logo-mark {
+      width: 38px; height: 38px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      border-radius: var(--radius);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'DM Serif Display', serif;
+      font-size: 18px; color: var(--navy);
+    }
+    .footer-logo-text { display: flex; flex-direction: column; line-height: 1.2; }
+    .footer-logo-ko { font-size: 12px; font-weight: 700; color: var(--white); }
+    .footer-logo-en { font-size: 9px; color: var(--gold-light); letter-spacing: 0.1em; }
+    .footer-desc { font-size: 13px; color: rgba(255,255,255,0.4); line-height: 1.8; }
+
+    .footer-links-title {
+      font-size: 11px; font-weight: 700; color: var(--gold);
+      letter-spacing: 0.1em; text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .footer-links { display: flex; flex-direction: column; gap: 10px; }
+    .footer-links a {
+      font-size: 13px; color: rgba(255,255,255,0.5); text-decoration: none;
+      transition: color var(--transition);
+    }
+    .footer-links a:hover { color: var(--white); }
+
+    .footer-cta-box {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(200,153,42,0.25);
+      border-radius: var(--radius-lg); padding: 28px;
+      text-align: center; min-width: 240px;
+    }
+    .footer-cta-box p {
+      font-size: 13px; color: rgba(255,255,255,0.55);
+      margin-bottom: 16px; line-height: 1.6;
+    }
+    .footer-cta-box a {
+      display: block; padding: 12px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: var(--navy); font-size: 13px; font-weight: 700;
+      border-radius: var(--radius); text-decoration: none;
+      margin-bottom: 10px;
+      transition: opacity var(--transition);
+    }
+    .footer-cta-box a:hover { opacity: 0.9; }
+    .footer-cta-phone {
+      font-family: 'DM Serif Display', serif;
+      font-size: 20px; color: var(--white); letter-spacing: -0.5px;
+    }
+
+    .footer-bottom {
+      padding-top: 28px;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 14px;
+    }
+    .footer-copy { font-size: 12px; color: rgba(255,255,255,0.3); }
+    .footer-legal { display: flex; gap: 20px; }
+    .footer-legal a { font-size: 12px; color: rgba(255,255,255,0.3); text-decoration: none; }
+    .footer-legal a:hover { color: rgba(255,255,255,0.6); }
+
+    /* ── FLOATING CTA ── */
+    .float-cta {
+      position: fixed; bottom: 28px; right: 28px; z-index: 900;
+      display: flex; flex-direction: column; gap: 10px;
+      align-items: flex-end;
+    }
+    .float-btn {
+      display: flex; align-items: center; gap: 8px;
+      padding: 12px 20px;
+      border-radius: 100px;
+      font-size: 13px; font-weight: 700;
+      text-decoration: none; cursor: pointer; border: none;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .float-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,0,0,0.3); }
+    .float-btn-gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: var(--navy);
+    }
+    .float-btn-call {
+      background: var(--navy);
+      color: var(--white);
+      border: 1px solid rgba(200,153,42,0.3);
+    }
+    .float-btn svg { width: 16px; height: 16px; }
+    .float-btn-gold svg { stroke: var(--navy); fill: none; stroke-width: 2; }
+    .float-btn-call svg { stroke: var(--gold-light); fill: none; stroke-width: 2; }
+
+    /* ── SCROLL ANIMATIONS ── */
+    .fade-up {
+      opacity: 0; transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .fade-up:nth-child(2) { transition-delay: 0.1s; }
+    .fade-up:nth-child(3) { transition-delay: 0.2s; }
+    .fade-up:nth-child(4) { transition-delay: 0.3s; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 50px; }
+      .hero-circle { display: none; }
+      .hero-card { max-width: 480px; }
+      .why-grid { grid-template-columns: repeat(2, 1fr); }
+      .services-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+      .contact-form { max-width: 600px; }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+      .footer-cta-box { grid-column: 1/-1; max-width: 340px; margin: 0 auto; }
+      .process-line { display: none; }
+      .process-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 70px 0; }
+      nav { display: none; }
+      .hamburger { display: flex; }
+      .btn-header { display: none; }
+      .hero-stats { flex-direction: column; gap: 24px; }
+      .stat-divider { display: none; }
+      .why-grid { grid-template-columns: 1fr; }
+      .trust-bar-inner { gap: 0; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr; gap: 36px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .float-cta { bottom: 20px; right: 16px; }
+      .hero-badge span { font-size: 10px; }
+    }
+
+    @media (max-width: 480px) {
+      .header-inner { padding: 0 16px; }
+      .hero-inner { padding: 60px 16px; }
+      .container { padding: 0 16px; }
+      .hero-ctas { flex-direction: column; }
+      .btn-primary, .btn-secondary { justify-content: center; }
+      .cta-banner-btns { flex-direction: column; align-items: center; }
+      .contact-form { padding: 28px 20px; }
+      .footer-inner { padding: 0 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="main-header">
+  <div class="header-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">D</div>
+      <div class="logo-text">
+        <span class="logo-ko">드림윈빌딩서비스</span>
+        <span class="logo-en">Dreamwin Building Service</span>
+      </div>
+    </a>
+    <nav>
+      <a href="#why">서비스 강점</a>
+      <a href="#services">사업분야</a>
+      <a href="#process">진행절차</a>
+      <a href="#contact">무료 견적</a>
+    </nav>
+    <a href="#contact" class="btn-header">무료 현장점검 신청 →</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#why" onclick="closeMobileNav()">서비스 강점</a>
+  <a href="#services" onclick="closeMobileNav()">사업분야</a>
+  <a href="#process" onclick="closeMobileNav()">진행절차</a>
+  <a href="#contact" onclick="closeMobileNav()">무료 견적 문의</a>
+  <a href="#contact" class="btn-mobile-cta" onclick="closeMobileNav()">📋 무료 현장점검 신청하기</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-circle"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <div class="hero-badge-dot"></div>
+        <span>대전·세종·충청 전문 B2B 건물관리 기업</span>
+      </div>
+      <h1 class="hero-h1">
+        쾌적한 업무환경,<br/>
+        <em>완벽한 빌딩관리</em>는<br/>
+        드림윈이 책임집니다
+      </h1>
+      <p class="hero-sub">
+        기업 전용 정기청소부터 빌딩 시설관리까지. 직고용 전문인력과 체계적인 품질관리 시스템으로 귀사의 건물을 믿고 맡길 수 있는 파트너가 되겠습니다.
+      </p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          무료 현장점검 신청
+        </a>
+        <a href="tel:18110820" class="btn-secondary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 7.36 19.79 19.79 0 015.07 2 2 2 0 017.05 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L11.09 7.1A16 16 0 0018.9 14.91l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          1811-0820 전화상담
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">120<span>+</span></div>
+          <div class="stat-label">계약 관리 현장 수</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-num">98<span>%</span></div>
+          <div class="stat-label">고객 재계약률</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-num">10<span>년+</span></div>
+          <div class="stat-label">업계 전문 경력</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero quick form card -->
+    <div class="hero-card">
+      <div class="hero-card-title">📋 빠른 상담 신청</div>
+      <div class="hero-card-form">
+        <input type="text" id="hc-company" placeholder="회사명 (필수)" />
+        <input type="text" id="hc-name" placeholder="담당자명" />
+        <input type="tel" id="hc-phone" placeholder="연락처 (필수)" />
+        <select id="hc-service">
+          <option value="" disabled selected>서비스 선택</option>
+          <option value="regular">기업 정기청소</option>
+          <option value="facility">빌딩 시설관리</option>
+          <option value="both">정기청소 + 시설관리</option>
+          <option value="special">특수청소 (왁스·카펫·에어컨 등)</option>
+          <option value="consult">기타 / 상담 원함</option>
+        </select>
+        <button class="btn-full" onclick="submitHeroForm()">무료 현장점검 신청하기 →</button>
+        <p class="hero-card-note">✓ 24시간 이내 담당자가 직접 연락드립니다</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <div>
+        <div class="trust-text-title">100% 직고용 인력</div>
+        <div class="trust-text-sub">외주·하도급 없는 직접 고용</div>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+      </div>
+      <div>
+        <div class="trust-text-title">전담 고객관리팀</div>
+        <div class="trust-text-sub">계약부터 사후관리까지 밀착 지원</div>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <div>
+        <div class="trust-text-title">체계적 품질관리</div>
+        <div class="trust-text-sub">정기 현장점검·보고 시스템 운영</div>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+      </div>
+      <div>
+        <div class="trust-text-title">대전·세종 지역 특화</div>
+        <div class="trust-text-sub">충청권 기업 전문 빠른 대응</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WHY CHOOSE US -->
+<section id="why">
+  <div class="container">
+    <div class="section-label">Why Dreamwin</div>
+    <h2 class="section-title">드림윈이 달라야 하는<br/>4가지 이유</h2>
+    <p class="section-sub">단순 청소 대행이 아닙니다. 기업 파트너십 기반의 체계적 건물관리 서비스입니다.</p>
+    <div class="why-grid">
+      <div class="why-card fade-up">
+        <div class="why-num">01</div>
+        <div class="why-icon-wrap">
+          <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+        </div>
+        <div class="why-card-title">기업 맞춤형<br/>B2B 솔루션</div>
+        <div class="why-card-desc">소규모 사무실부터 대형 빌딩까지. 현장 규모, 업종, 예산에 최적화된 맞춤 청소 계획을 설계합니다. 획일화된 서비스가 아닌 귀사만을 위한 전담 관리안을 제공합니다.</div>
+        <div class="why-card-tag">Customized Plan</div>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-num">02</div>
+        <div class="why-icon-wrap">
+          <svg viewBox="0 0 24 24"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+        </div>
+        <div class="why-card-title">철저한<br/>품질관리 시스템</div>
+        <div class="why-card-desc">서비스 완료 후 정기 현장점검 리포트를 제공하며, 담당 고객관리자가 지속적으로 서비스 품질을 모니터링합니다. 불만족 시 즉각 재작업을 보장합니다.</div>
+        <div class="why-card-tag">Quality Guarantee</div>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-num">03</div>
+        <div class="why-icon-wrap">
+          <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <div class="why-card-title">검증된<br/>전문 직고용 인력</div>
+        <div class="why-card-desc">100% 직접 고용한 전문 인력만 투입합니다. 외주·하도급이 없어 인력의 질과 책임이 명확합니다. 4대보험 완비, 정기 위생교육 이수 인원만 현장에 배치합니다.</div>
+        <div class="why-card-tag">Certified Staff</div>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-num">04</div>
+        <div class="why-icon-wrap">
+          <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+        </div>
+        <div class="why-card-title">투명한<br/>비용 관리</div>
+        <div class="why-card-desc">숨겨진 비용 없이 사전에 정확한 견적을 제시합니다. 계약 단가, 투입 인원, 작업 범위를 명문화하여 담당자가 상급자에게 보고하기 쉬운 명확한 비용 구조를 제공합니다.</div>
+        <div class="why-card-tag">Transparent Cost</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-label">Our Services</div>
+    <h2 class="section-title">전문 사업 분야</h2>
+    <p class="section-sub">기업의 업무 환경과 빌딩 운영 모두를 책임지는 종합 건물관리 서비스를 제공합니다.</p>
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <div class="service-card-accent"></div>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <div class="service-card-title">기업 정기청소</div>
+        <div class="service-card-en">Commercial Regular Cleaning</div>
+        <div class="service-card-desc">
+          사무실, 기업 본사, 상업 복합시설, 의료기관 등 다양한 기업 환경에 특화된 정기청소 서비스입니다. 월 단위 계약을 통해 안정적이고 일관된 청결 환경을 유지합니다. 왁스코팅, 카펫청소, 에어컨 청소 등 특수 청소도 함께 제공합니다.
+        </div>
+        <div class="service-tags">
+          <span class="service-tag">사무실 정기청소</span>
+          <span class="service-tag">기업 본사·공장</span>
+          <span class="service-tag">상업시설</span>
+          <span class="service-tag">의료·공공기관</span>
+          <span class="service-tag">왁스코팅</span>
+          <span class="service-tag">카펫·에어컨 청소</span>
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-card-accent"></div>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <div class="service-card-title">빌딩 시설관리</div>
+        <div class="service-card-en">Building & Facility Management</div>
+        <div class="service-card-desc">
+          건물의 전반적인 시설 유지보수부터 안전관리까지 종합적으로 대행합니다. 체계적인 시스템을 통해 건물주와 임차인 모두 만족하는 빌딩 운영 환경을 구현합니다. 대전·세종 지역 특화 빠른 대응이 강점입니다.
+        </div>
+        <div class="service-tags">
+          <span class="service-tag">종합 시설관리</span>
+          <span class="service-tag">전기·기계 유지보수</span>
+          <span class="service-tag">안전관리</span>
+          <span class="service-tag">건물 미화관리</span>
+          <span class="service-tag">방역·소독</span>
+          <span class="service-tag">기타 부대관리</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="container">
+    <div class="section-label">How We Work</div>
+    <h2 class="section-title">간단한 4단계 진행 절차</h2>
+    <p class="section-sub">처음 연락부터 서비스 시작까지 빠르고 명확하게 진행합니다.</p>
+    <div class="process-steps">
+      <div class="process-line"></div>
+      <div class="process-grid">
+        <div class="process-item fade-up">
+          <div class="process-bubble">
+            <div class="process-bubble-num">1</div>
+          </div>
+          <div class="process-title">온라인·전화 상담</div>
+          <div class="process-desc">웹사이트 문의 또는 전화(1811-0820) 접수 시 24시간 내 담당자가 연락드립니다.</div>
+        </div>
+        <div class="process-item fade-up">
+          <div class="process-bubble">
+            <div class="process-bubble-num">2</div>
+          </div>
+          <div class="process-title">무료 현장 방문 점검</div>
+          <div class="process-desc">현장을 직접 방문하여 규모, 상태, 필요 서비스를 파악합니다. 비용 부담 없이 진행됩니다.</div>
+        </div>
+        <div class="process-item fade-up">
+          <div class="process-bubble">
+            <div class="process-bubble-num">3</div>
+          </div>
+          <div class="process-title">맞춤 제안서·견적 제출</div>
+          <div class="process-desc">현장 분석을 바탕으로 최적화된 서비스 계획과 투명한 견적서를 제출합니다.</div>
+        </div>
+        <div class="process-item fade-up">
+          <div class="process-bubble">
+            <div class="process-bubble-num">4</div>
+          </div>
+          <div class="process-title">계약 체결 및 서비스 시작</div>
+          <div class="process-desc">계약 완료 후 전담팀을 배정하여 전문적이고 안정적인 서비스를 즉시 시작합니다.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MID CTA BANNER -->
+<div class="cta-banner">
+  <div class="container cta-banner-inner">
+    <h2>지금 바로 무료 현장점검을 신청하세요</h2>
+    <p>대전·세종 전 지역 무료 방문 견적 서비스 제공 중. 담당자가 직접 방문하여 최적의 솔루션을 제안합니다.</p>
+    <div class="cta-banner-btns">
+      <a href="#contact" class="btn-gold">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        무료 현장점검 신청하기
+      </a>
+      <a href="tel:18110820" class="btn-outline-white">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 7.36 19.79 19.79 0 015.07 2 2 2 0 017.05 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L11.09 7.1A16 16 0 0018.9 14.91l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        1811-0820 바로 전화
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT FORM -->
+<section id="contact">
+  <div class="container">
+    <div class="section-label">Free Consultation</div>
+    <h2 class="section-title">무료 현장점검 &amp; 견적 신청</h2>
+    <p class="section-sub">아래 양식을 작성해 주시면 24시간 이내 담당자가 직접 연락드립니다.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-highlight">
+          <div class="contact-highlight-title">📞 전화 상담</div>
+          <div class="contact-phone">1811-0820</div>
+          <div class="contact-hours">평일 09:00 – 18:00 (토·일·공휴일 문의는 익일 처리)</div>
+        </div>
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="contact-detail-label">사업 지역</div>
+              <div class="contact-detail-value">대전 유성구 본사 · 대전·세종·충청 전 지역 서비스</div>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <div class="contact-detail-label">빠른 응답 보장</div>
+              <div class="contact-detail-value">문의 접수 후 24시간 이내 담당자 직접 연락</div>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <div>
+              <div class="contact-detail-label">현장점검 비용</div>
+              <div class="contact-detail-value">100% 무료 방문 점검 및 견적 제공</div>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="contact-detail-label">이메일 문의</div>
+              <div class="contact-detail-value">dreamwin.kr 공식 홈페이지 문의</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lead Gen Form -->
+      <div class="contact-form">
+        <div id="form-area">
+          <div class="form-title">견적 신청서 작성</div>
+          <div class="form-sub">담당자 검토 후 맞춤 제안서와 함께 연락드립니다.</div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>회사명 <span>*</span></label>
+              <input type="text" id="f-company" placeholder="(주)회사명" />
+            </div>
+            <div class="form-group">
+              <label>담당자명 <span>*</span></label>
+              <input type="text" id="f-name" placeholder="홍길동" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>연락처 <span>*</span></label>
+              <input type="tel" id="f-phone" placeholder="010-0000-0000" />
+            </div>
+            <div class="form-group">
+              <label>이메일</label>
+              <input type="email" id="f-email" placeholder="example@company.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>건물 위치</label>
+            <input type="text" id="f-location" placeholder="대전 유성구 / 세종시 등 지역 입력" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>건물 유형</label>
+              <select id="f-buildingtype">
+                <option value="" disabled selected>유형 선택</option>
+                <option>사무실 (단독)</option>
+                <option>기업 본사·빌딩</option>
+                <option>공장·물류센터</option>
+                <option>의료기관</option>
+                <option>공공기관</option>
+                <option>상업시설·복합건물</option>
+                <option>기타</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>건물 규모 (㎡ 또는 평)</label>
+              <input type="text" id="f-size" placeholder="예: 500㎡ / 150평" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>희망 서비스 <span>*</span></label>
+            <select id="f-service">
+              <option value="" disabled selected>서비스 선택</option>
+              <option>정기청소 (Regular Cleaning)</option>
+              <option>시설관리 (Facility Management)</option>
+              <option>정기청소 + 시설관리 (통합 계약)</option>
+              <option>특수청소 (왁스·카펫·에어컨 등)</option>
+              <option>기타 / 상담 후 결정</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>추가 문의 사항</label>
+            <textarea id="f-message" placeholder="기타 요청 사항이나 현재 불편한 점을 자유롭게 작성해주세요."></textarea>
+          </div>
+          <button class="form-submit" onclick="submitMainForm()">
+            무료 현장점검 신청하기 →
+          </button>
+          <p class="form-note">수집된 정보는 견적 및 서비스 안내 목적으로만 사용되며, 제3자에게 제공되지 않습니다.</p>
+        </div>
+
+        <div class="form-success" id="form-success">
+          <div class="form-success-icon">
+            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3>신청이 완료되었습니다!</h3>
+          <p>감사합니다. 담당자가 24시간 이내에 입력하신 연락처로 직접 연락드리겠습니다.<br/><br/>긴급 문의는 <strong>1811-0820</strong>으로 연락 주세요.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-about">
+        <div class="footer-logo">
+          <div class="footer-logo-mark">D</div>
+          <div class="footer-logo-text">
+            <span class="footer-logo-ko">드림윈빌딩서비스</span>
+            <span class="footer-logo-en">Dreamwin Building Service Co., Ltd.</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          대전·세종·충청 지역 기업 정기청소 및 빌딩 시설관리 전문 기업. 직고용 인력과 체계적 시스템으로 기업 파트너의 업무 환경을 책임집니다.
+        </p>
+      </div>
+      <div>
+        <div class="footer-links-title">바로가기</div>
+        <div class="footer-links">
+          <a href="#why">드림윈 강점</a>
+          <a href="#services">사업 분야</a>
+          <a href="#process">서비스 절차</a>
+          <a href="#contact">무료 견적 신청</a>
+          <a href="https://dreamwin.kr" target="_blank">공식 홈페이지 →</a>
+        </div>
+      </div>
+      <div class="footer-cta-box">
+        <p>신규 계약 문의 환영합니다.<br/>무료 현장점검 후 제안드립니다.</p>
+        <a href="#contact">📋 견적 신청하기</a>
+        <div class="footer-cta-phone">1811-0820</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.35);margin-top:6px;">평일 09:00 – 18:00</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">
+        © 2024 주식회사 드림윈빌딩서비스. All rights reserved.<br/>
+        대전광역시 유성구 | 사업자등록번호 : 000-00-00000
+      </div>
+      <div class="footer-legal">
+        <a href="#">개인정보처리방침</a>
+        <a href="#">이용약관</a>
+        <a href="https://dreamwin.kr" target="_blank">dreamwin.kr</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING CTA -->
+<div class="float-cta">
+  <a href="#contact" class="float-btn float-btn-gold">
+    <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+    무료 현장점검 신청
+  </a>
+  <a href="tel:18110820" class="float-btn float-btn-call">
+    <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 7.36 19.79 19.79 0 015.07 2 2 2 0 017.05 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L11.09 7.1A16 16 0 0018.9 14.91l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+    1811-0820
+  </a>
+</div>
+
+<script>
+  // Mobile nav
+  function toggleMobileNav() {
+    document.getElementById('mobileNav').classList.toggle('open');
+  }
+  function closeMobileNav() {
+    document.getElementById('mobileNav').classList.remove('open');
+  }
+
+  // Header scroll effect
+  window.addEventListener('scroll', () => {
+    const header = document.getElementById('main-header');
+    if (window.scrollY > 60) {
+      header.style.background = 'rgba(11,31,58,0.99)';
+      header.style.boxShadow = '0 2px 20px rgba(0,0,0,0.25)';
+    } else {
+      header.style.background = 'rgba(11,31,58,0.97)';
+      header.style.boxShadow = 'none';
+    }
+  });
+
+  // Scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Smooth scroll for all anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // Hero quick form submit
+  function submitHeroForm() {
+    const company = document.getElementById('hc-company').value.trim();
+    const phone = document.getElementById('hc-phone').value.trim();
+    if (!company || !phone) {
+      alert('회사명과 연락처는 필수 입력 항목입니다.');
+      return;
+    }
+    // Pre-fill main form
+    document.getElementById('f-company').value = company;
+    document.getElementById('f-phone').value = phone;
+    document.getElementById('f-name').value = document.getElementById('hc-name').value;
+    document.getElementById('f-service').value = '';
+    // Scroll to main form
+    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  // Main form submit
+  function submitMainForm() {
+    const company = document.getElementById('f-company').value.trim();
+    const name = document.getElementById('f-name').value.trim();
+    const phone = document.getElementById('f-phone').value.trim();
+    const service = document.getElementById('f-service').value;
+
+    if (!company || !name || !phone || !service) {
+      alert('회사명, 담당자명, 연락처, 희망 서비스는 필수 입력 항목입니다.');
+      return;
+    }
+
+    // In a real deployment this would POST to a backend/CRM
+    document.getElementById('form-area').style.display = 'none';
+    document.getElementById('form-success').style.display = 'block';
+    // Scroll to show success
+    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  // Smooth number counter animation for hero stats
+  function animateCounter(el, target, suffix) {
+    let start = 0;
+    const duration = 1800;
+    const step = (timestamp) => {
+      if (!start) start = timestamp;
+      const progress = Math.min((timestamp - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.floor(eased * target) + suffix;
+      if (progress < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  // Trigger counter when hero is visible
+  let countersTriggered = false;
+  const heroObserver = new IntersectionObserver((entries) => {
+    if (entries[0].isIntersecting && !countersTriggered) {
+      countersTriggered = true;
+      // We animate the text nodes of .stat-num
+      const statNums = document.querySelectorAll('.stat-num');
+      // 120+, 98%, 10년+
+      setTimeout(() => {
+        statNums[0].innerHTML = '<span id="c1">0</span><span>+</span>';
+        animateCounter(document.getElementById('c1'), 120, '');
+      }, 300);
+      setTimeout(() => {
+        statNums[1].innerHTML = '<span id="c2">0</span><span>%</span>';
+        animateCounter(document.getElementById('c2'), 98, '');
+      }, 600);
+      setTimeout(() => {
+        statNums[2].innerHTML = '<span id="c3">0</span><span>년+</span>';
+        animateCounter(document.getElementById('c3'), 10, '');
+      }, 900);
+    }
+  }, { threshold: 0.5 });
+
+  const heroEl = document.getElementById('hero');
+  if (heroEl) heroObserver.observe(heroEl);
+</script>
+</body>
+</html>
